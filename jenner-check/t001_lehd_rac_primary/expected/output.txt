@@ -1,0 +1,16 @@
+
+  Obs  Year  Full census tract ID (2010): ssccctttttt           County name  Metropolitan statistical area (2015 definition)  Total primary jobs  Number of primary jobs with earnings $1250/month or less  Number of primary jobs with earnings $1251/month to $3333/month  Number of primary jobs with earnings greater than $3333/month
+-----  ----  ----------------------------------------  --------------------  -----------------------------------------------  ------------------  --------------------------------------------------------  ---------------------------------------------------------------  -------------------------------------------------------------
+    1  2017  11001000100                               District of Columbia  47900                                                          1200                                                       200                                                              400                                                            600
+    2  2017  51013100100                               Arlington County      47900                                                           980                                                       160                                                              330                                                            490
+    3  2017  24031700101                               Montgomery County     47900                                                          1450                                                       250                                                              500                                                            700
+    4  2008  11001000100                               District of Columbia  47900                                                           900                                                       150                                                              300                                                            450
+    5  2017  51840000100                               Winchester city       49020                                                           420                                                        90                                                              160                                                            170
+
+                                                   The FREQ Procedure
+
+                                  Cumulative    Cumulative
+Year    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------
+2008            1     20.00            1        20.00
+2017            4     80.00            5       100.00

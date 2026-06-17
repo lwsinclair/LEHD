@@ -1,0 +1,19 @@
+
+  Obs  Year  Full census tract ID (2010): ssccctttttt            County name  Metropolitan statistical area (2015 definition)  Total jobs  Number of jobs in NAICS sector 31-33 (Manufacturing)  Number of jobs in NAICS sector 44-45 (Retail Trade)  Number of jobs in NAICS sector 62 (Health Care and Social Assistance)
+-----  ----  ----------------------------------------  ---------------------  -----------------------------------------------  ----------  ----------------------------------------------------  ---------------------------------------------------  ---------------------------------------------------------------------
+    1  2017  11001980000                               District of Columbia   47900                                                  6100                                                   108                                                  380                                                                    768
+    2  2017  51059451000                               Fairfax County         47900                                                  4000                                                    71                                                  247                                                                    494
+    3  2017  24033800100                               Prince Georges County  47900                                                  2500                                                    45                                                  155                                                                    310
+    4  2009  11001980000                               District of Columbia   47900                                                  5700                                                   100                                                  356                                                                    712
+    5  2017  51840000200                               Winchester city        49020                                                   780                                                    18                                                   52                                                                     98
+
+                                                  The MEANS Procedure
+
+ Variable  Label                                               N            Sum           Mean
+ ---------------------------------------------------------------------------------------------
+ c000      Total jobs                                          5        19080.0         3816.0
+ ca01      Number of jobs for workers age 29 or younger        5         4260.0          852.0
+ ca02      Number of jobs for workers age 30 to 54             5        10900.0         2180.0
+ ca03      Number of jobs for workers age 55 or older          5         3920.0          784.0
+ ---------------------------------------------------------------------------------------------
+

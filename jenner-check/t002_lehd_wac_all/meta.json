@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_lehd_wac_all",
+  "source_file": "prog/Read in LEHD tract files.sas",
+  "source_blob_sha": "45aa3f15b3440a4259453c03f91ed4b236c674b0",
+  "source_commit": "9ec4cb7039e7b3931335d667fa864ae1ba4d9e7c",
+  "tier": "real_data",
+  "notes": "DATA step reads the LEHD Worker Area Characteristics (All Jobs) tract file. A 5-row sample matching the upstream column layout is inlined as DATALINES (a copy is kept at input/ for reference); the $ctym15f. char format defined in autoexec stands in for the StdLocal include. infile/input/length/label/put recode and the year+metro where-filter are unchanged from upstream."
+}

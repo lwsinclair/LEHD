@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-17T16:45:28.404586+00:00",
+  "_captured_run_id": "r_019ed678fd187df2a42e4048bac444b7",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT $ctym15f defined (4 ranges).",
+    "NOTE: Read 5 rows from DATALINES.",
+    "NOTE: Wrote WORK.wac_all_1 (5 rows, 49 columns).",
+    "NOTE: PROC PRINT completed: 5 observations printed, 8 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
